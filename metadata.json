@@ -1,0 +1,8 @@
+{
+  "name": "Pinball Foundry",
+  "description": "Interactive pinball table designer with a sub-stepped 2D physics engine, customizable bumpers, flippers, slingshots, targets, and live cabinet playtesting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
