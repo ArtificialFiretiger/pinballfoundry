@@ -26,6 +26,9 @@ jobs:
         run: |
           ls -la dist
           test -f dist/index.html
+      - name: Copy meta
+        run: |
+          cp metadat.json ./dist
       - name: FTP Deploy
         env:
           FTP_HOST: ${{ secrets.FTP_SERVER }}
